@@ -1,0 +1,481 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fa;
+    color: #172b3a;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: white;
+}
+
+header h2 {
+    color: #087f8c;
+    font-size: 19px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172b3a;
+    margin-left: 20px;
+}
+
+.hero {
+    padding: 110px 10%;
+    background: #e5f3f3;
+}
+
+.label {
+    color: #087f8c;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #087f8c;
+}
+
+.hero > p:not(.label) {
+    max-width: 550px;
+    line-height: 1.8;
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #087f8c;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #065d67;
+}
+
+.content {
+    padding: 75px 8%;
+}
+
+.content h2, .facts h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+.organ-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.emoji {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.organ-card p {
+    color: #647482;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.facts {
+    padding: 75px 8%;
+    background: #e5f3f3;
+}
+
+#fact {
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #172b3a;
+    color: white;
+    line-height: 2;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero {
+        padding: 75px 8%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+.organ-card {
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.organ-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #087f8c25;
+}
+
+.organ-info {
+    background: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #087f8c;
+    line-height: 1.8;
+}
+
+.organ-info h3 {
+    margin-bottom: 10px;
+}
+/* Professional design improvements */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.organ-card {
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.organ-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+@media (max-width: 700px) {
+    .cards .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+}
+/* Quiz design */
+
+#quiz .organ-info {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+#answers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+#answers button {
+    background-color: #e8f5f5;
+    color: #123b4a;
+    border: 2px solid #b9dddd;
+    border-radius: 12px;
+    padding: 14px 22px;
+    font-size: 16px;
+}
+
+#answers button:hover:not(:disabled) {
+    background-color: #b9dddd;
+}
+
+#answers button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#quiz-result {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#quiz-score {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* QUIZ DESIGN */
+
+#quiz .organ-info {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+#answers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+#answers button {
+    background-color: #e8f5f5;
+    color: #123b4a;
+    border: 2px solid #b9dddd;
+    border-radius: 12px;
+    padding: 14px 22px;
+    font-size: 16px;
+}
+
+#answers button:hover:not(:disabled) {
+    background-color: #b9dddd;
+}
+
+#answers button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#quiz-result {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#quiz-score {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* NAVIGATION DESIGN */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 7%;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123b4a;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #16a6a6;
+}
+
+/* HOMEPAGE DESIGN */
+
+.hero {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.15;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+.hero h1 span {
+    color: #16a6a6;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+.hero button {
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background-color: #16a6a6;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+.organ-image {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+    transition: transform 0.4s ease;
+}
+
+.organ-card:hover .organ-image {
+    transform: scale(1.12);
+}
+.organ-card h3 {
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.organ-card p {
+    line-height: 1.6;
+}
+
+#organ-search {
+    width: 100%;
+    max-width: 400px;
+    padding: 14px 18px;
+    margin: 20px 0;
+    border: 2px solid #b9dddd;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+#organ-search:focus {
+    border-color: #16a6a6;
+}
+
+.organ-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.organ-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px #00000015;
+}
+
+#diseases .organ-card {
+    border-left: 4px solid #16a6a6;
+}
+
+#diseases .organ-card:hover {
+    border-left-color: #087f8c;
+    transform: translateY(-8px);
+}
+#organ-cards {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 25px;
+    width: 100%;
+}
+
+#organ-cards .organ-card {
+    width: 100%;
+    min-width: 0;
+    display: block;
+}
+/* FLIP ORGAN CARDS */
+
+#organ-cards .organ-card {
+    padding: 0;
+    min-height: 320px;
+    background: transparent;
+    box-shadow: none;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    min-height: 320px;
+    transform-style: preserve-3d;
+    transition: transform 0.7s;
+}
+
+.organ-card.is-flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-face {
+    position: absolute;
+    inset: 0;
+    min-height: 320px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000012;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+    background: #e5f3f3;
+}
+
+.flip-card-back p {
+    line-height: 1.8;
+    color: #172b3a;
+    margin-top: 15px;
+}
+
+.flip-card-front .organ-image {
+    width: 160px;
+    height: 160px;
+}
+
+#organ-cards .organ-card:hover .organ-image {
+    transform: none;
+}

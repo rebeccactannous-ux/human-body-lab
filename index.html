@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Human Body Lab</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+    <h2>THE HUMAN BODY LAB</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#diseases">Diseases</a>
+        <a href="#discoveries">Discoveries</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#facts">Facts</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p class="label">SCIENCE • DISCOVERY • HEALTH</p>
+    <h1>Discover the <span>extraordinary</span> human body.</h1>
+    <p>Explore the science behind your body. Discover organs, understand diseases, and learn something new every day.</p>
+    <button onclick="exploreBody()">Explore the body →</button>
+
+</section>
+
+
+<section class="content" id="explore">
+
+    <p class="label">INSIDE YOU</p>
+    <h2>Meet your organs.</h2>
+
+    <input
+        type="text"
+        id="organ-search"
+        placeholder="Search for an organ..."
+        onkeyup="searchOrgan()"
+    >
+
+    <button onclick="clearOrganSearch()">Clear Search</button>
+
+    <div class="cards" id="organ-cards">
+
+        <!-- HEART -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/heart.png" alt="Human heart" class="organ-image">
+                    <h3>The Heart</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>The Heart </h3>
+                    <p>The heart is a muscular organ that pumps blood throughout the body. Blood carries oxygen and nutrients to your cells.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BRAIN -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/brain.png" alt="Human brain" class="organ-image">
+                    <h3>The Brain</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>The Brain </h3>
+                    <p>The brain is the control center of the nervous system. It helps us think, learn, remember and move.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- LUNGS -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/lungs.png" alt="Human lungs" class="organ-image">
+                    <h3>The Lungs</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>The Lungs </h3>
+                    <p>The lungs help us breathe. They bring oxygen into the body and remove carbon dioxide when we breathe out.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- LIVER -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/liver.png" alt="Human liver" class="organ-image">
+                    <h3>The Liver</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>The Liver</h3>
+                    <p>The liver processes nutrients, helps remove harmful substances from the blood and produces bile to help digest fats.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- KIDNEYS -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/kidneys.png" alt="Human kidneys" class="organ-image">
+                    <h3>The Kidneys</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>The Kidneys</h3>
+                    <p>The kidneys filter waste and extra water from the blood. This helps produce urine and maintain the body's fluid balance.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- STOMACH -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/stomach.png" alt="Human stomach" class="organ-image">
+                    <h3>The Stomach</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>The Stomach</h3>
+                    <p>The stomach mixes food with digestive juices and breaks it down into a form that can be further digested.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SMALL INTESTINE -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/smallintestine.png" alt="Small intestine" class="organ-image">
+                    <h3>Small Intestine</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Small Intestine</h3>
+                    <p>The small intestine absorbs most of the nutrients from digested food so the body can use them.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- LARGE INTESTINE -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/largeintestine.png" alt="Large intestine" class="organ-image">
+                    <h3>Large Intestine</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Large Intestine</h3>
+                    <p>The large intestine absorbs water from the remaining digestive material and helps form stool.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PANCREAS -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/pancreas.png" alt="Pancreas" class="organ-image">
+                    <h3>Pancreas</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Pancreas</h3>
+                    <p>The pancreas produces digestive enzymes and hormones such as insulin, which helps regulate blood sugar.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SPLEEN -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/spleen.png" alt="Spleen" class="organ-image">
+                    <h3>Spleen</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Spleen</h3>
+                    <p>The spleen filters blood, removes old or damaged blood cells and helps the immune system fight infections.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLADDER -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/bladder.png" alt="Urinary bladder" class="organ-image">
+                    <h3>Urinary Bladder</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Urinary Bladder</h3>
+                    <p>The urinary bladder stores urine produced by the kidneys until it leaves the body.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- THYROID -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/thyroid.png" alt="Thyroid gland" class="organ-image">
+                    <h3>Thyroid Gland</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Thyroid Gland</h3>
+                    <p>The thyroid gland is in the neck. It produces hormones that help regulate metabolism, growth and energy use.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- GALLBLADDER -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/gallbladder.png" alt="Gallbladder" class="organ-image">
+                    <h3>Gallbladder</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Gallbladder</h3>
+                    <p>The gallbladder stores and concentrates bile made by the liver. Bile helps the body digest fats.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADRENAL GLANDS -->
+        <div class="organ-card" onclick="this.classList.toggle('is-flipped')">
+            <div class="flip-card-inner">
+                <div class="flip-card-face flip-card-front">
+                    <img src="images/adrenal.png" alt="Adrenal glands" class="organ-image">
+                    <h3>Adrenal Glands</h3>
+                    <p>Click to discover more.</p>
+                </div>
+                <div class="flip-card-face flip-card-back">
+                    <h3>Adrenal Glands</h3>
+                    <p>The adrenal glands sit above the kidneys. They produce hormones that help regulate stress responses, blood pressure and metabolism.</p>
+                    <p>Click to flip back.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="no-results" style="display: none;">
+        No organs found. Try another search.
+    </p>
+
+</section>
+
+<section class="content" id="diseases">
+    <p class="label">UNDERSTAND YOUR HEALTH</p>
+    <h2>Diseases Explained.</h2>
+    <p>Discover how different conditions affect the human body.</p>
+
+    <div class="cards">
+
+        <div class="organ-card" onclick="showDisease('asthma')">
+            <div class="emoji">🌬️</div>
+            <h3>Asthma</h3>
+            <p>A condition that affects the airways and can make breathing difficult.</p>
+        </div>
+
+        <div class="organ-card" onclick="showDisease('anemia')">
+            <div class="emoji">🩸</div>
+            <h3>Anemia</h3>
+            <p>A condition in which the blood does not have enough healthy red blood cells or hemoglobin.</p>
+        </div>
+
+        <div class="organ-card" onclick="showDisease('diabetes')">
+            <div class="emoji">🧪</div>
+            <h3>Diabetes</h3>
+            <p>A condition that affects how the body regulates blood glucose.</p>
+        </div>
+
+    </div>
+
+
+</section>
+<section class="content" id="discoveries">
+
+    <p class="label">SCIENCE & INNOVATION</p>
+    <h2>Medical Discoveries.</h2>
+    <p>Explore discoveries that changed modern medicine.</p>
+
+    <div class="cards">
+
+        <div class="organ-card">
+            <div class="emoji">💊</div>
+            <h3>Penicillin</h3>
+            <p>An antibiotic discovered by Alexander Fleming in 1928.</p>
+        </div>
+
+        <div class="organ-card">
+            <div class="emoji">💉</div>
+            <h3>Vaccines</h3>
+            <p>Vaccines help the immune system recognize and fight infections.</p>
+        </div>
+
+        <div class="organ-card">
+            <div class="emoji">🧲</div>
+            <h3>MRI</h3>
+            <p>A technology that creates detailed images of structures inside the body.</p>
+        </div>
+
+    </div>
+</section>
+<section class="content" id="quiz">
+
+    <p class="label">TEST YOUR KNOWLEDGE</p>
+    <h2>Science Quiz.</h2>
+    <p>Answer these five questions about the human body!</p>
+
+    <div class="organ-info">
+
+        <h3 id="question">1. Which organ pumps blood around the body?</h3>
+
+        <div id="answers">
+            <button onclick="checkQuizAnswer(0)">The Brain</button>
+            <button onclick="checkQuizAnswer(1)">The Heart</button>
+            <button onclick="checkQuizAnswer(2)">The Lungs</button>
+        </div>
+
+        <p id="quiz-result">Choose your answer!</p>
+        <p id="quiz-score">Score: 0</p>
+
+        <button id="next-question" onclick="nextQuestion()" style="display:none;">
+            Next Question →
+        </button>
+
+        <button id="restart-quiz" onclick="restartQuiz()" style="display:none;">
+            Restart Quiz
+        </button>
+
+    </div>
+
+</section>
+<section class="facts" id="facts">
+    <p class="label">DID YOU KNOW?</p>
+    <h2>Discover a science fact.</h2>
+    <p id="fact">Ready to learn something surprising?</p>
+    <button onclick="newFact()">Show me a fact</button>
+</section>
+
+<footer>
+    THE HUMAN BODY LAB © 2026
+    <p>Explore. Discover. Understand.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
